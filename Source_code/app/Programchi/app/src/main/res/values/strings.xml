@@ -1,0 +1,77 @@
+<resources>
+    <!-- Application name -->
+    <string name="app_name">Programchi</string>
+
+    <!-- Google Play url. Change your.package.name with your own package name. -->
+    <string name="google_play_url">bazaar://details?id=ir.programchi</string>
+    <!-- Banner ad id. Insert your own banner id, you can get banner id via admob. -->
+    <string name="banner_ad_unit_id">BANNER_AD_UNIT_ID</string>
+    <!-- Interstitial ad id. Insert your own interstitial id, you can get interstitial id via admob. -->
+    <string name="interstitial_ad_unit_id">INTERSTITIAL_AD_UNIT_ID</string>
+    <!-- Social media URLs. Change with your Facebook and Twitter page. -->
+    <string name="url_facebook">https://www.facebook.com/studioapk</string>
+    <string name="url_twitter">https://twitter.com/studioapk</string>
+
+    <!-- Handling articles without category -->
+    <string name="uncategorized">دسته بندی نشده</string>
+
+    <!-- Content -->
+    <string name="published_at">منتشر شده در</string>
+    <string name="by">توسط</string>
+
+    <!-- Alert message -->
+    <string name="no_result">نتیجه ای یافت نشد.</string>
+    <string name="no_internet_connection">دستگاه خود را به اینترنت متصل کنید</string>
+    <string name="no_comment">نظری وجود ندارد.</string>
+    <string name="response_error">مشکلی در سرور به وجود آمده است.</string>
+    <string name="retry">تلاش مجدد</string>
+
+    <!-- About preferences values -->
+    <string name="pref_app_title">نام اپلیکیشن</string>
+    <string name="pref_app_summary">استدیو اپ</string>
+    <string name="pref_version_title">Build Version</string>
+    <string name="pref_version_summary">Version 1.0</string>
+    <string name="pref_developer_title">برنامه نویس</string>
+    <string name="pref_developer_summary">محمد حسین جعفری پور</string>
+    <string name="pref_copyright_title">کپی رایت</string>
+    <string name="pref_copyright_summary">تمامی حقوق برای استدیو اپ محفوظ است.</string>
+    <string name="pref_share_title">اشتراگ گذاری اپلیکیشن</string>
+    <string name="pref_share_summary">نظر شما در مورد اپلیکیشن چیست ؟</string>
+    <string name="pref_rate_review_title">ثبت نظر &amp;</string>
+    <string name="pref_rate_review_summary">اپلیکیشن را با دوستانتان به اشتراک بگذارید اگر میل هستید</string>
+
+    <!-- About preferences keys, DO NOT change preferences keys below -->
+    <string name="pref_share_key">prefShareKey</string>
+    <string name="pref_rate_review_key">prefRateReviewKey</string>
+
+    <!-- Sharing contents -->
+    <string name="share_to">اشتراک گذاری با</string>
+    <string name="subject"></string>
+    <string name="message"></string>
+
+    <!-- Drawer menu items and toolbar titles  -->
+    <string name="recent_news">آخرین آموزش ها</string>
+    <string name="categories">فهرست</string>
+    <string name="facebook">فیسبوک</string>
+    <string name="twitter">تویتر</string>
+    <string name="about">درباره ما</string>
+    <string name="comment">نظر</string>
+    <string name="search_hint">جستجو</string>
+
+    <!-- Menu items name -->
+    <string name="menu_comment">نظر</string>
+    <string name="menu_share">اشتراک گذاری</string>
+    <string name="menu_search">جستجو</string>
+    <string name="menu_backward">Backward</string>
+    <string name="menu_forward">Forward</string>
+    <string name="menu_refresh">تازه سازی</string>
+
+    <!-- Dialog -->
+    <string name="add_comment">اضافه کردن نظر</string>
+    <string name="name">نام</string>
+    <string name="email">ایمیل</string>
+    <string name="send">ارسال</string>
+    <string name="add_comment_success">نظر ما ثبت شد</string>
+    <string name="add_comment_failed">نظر شما ثبت نشد</string>
+    <string name="all_forms_must_be_filled">تمامی فیلد ها الزامی است.</string>
+</resources>

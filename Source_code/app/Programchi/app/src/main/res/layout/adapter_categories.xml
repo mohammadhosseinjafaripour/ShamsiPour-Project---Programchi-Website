@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	android:minHeight="@dimen/item_singleline_height"
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:background="@drawable/list_item_normal"
+	android:clickable="true" >
+	<TextView
+		android:id="@+id/txtCategoryName"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:textColor="@color/primary_text"
+		android:textSize="@dimen/subhead"
+		android:layout_gravity="center_vertical"
+		android:paddingLeft="@dimen/standard_margin"
+		android:paddingRight="@dimen/standard_margin"/>
+
+	<View
+		android:layout_width="match_parent"
+		android:layout_height="@dimen/divider_height"
+		android:background="@color/divider_color"/>
+</FrameLayout>

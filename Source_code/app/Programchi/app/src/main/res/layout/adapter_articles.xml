@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	android:minHeight="@dimen/item_twoline_height"
+	android:background="@drawable/list_item_normal"
+	android:clickable="true">
+
+	<com.makeramen.roundedimageview.RoundedImageView
+		android:id="@+id/imgThumbnail"
+		android:layout_width="@dimen/thumb_width"
+		android:layout_height="@dimen/thumb_height"
+		android:layout_alignParentLeft="true"
+		android:layout_centerVertical="true"
+		android:contentDescription="@string/app_name"
+		android:scaleType="centerCrop"
+		android:layout_marginLeft="@dimen/standard_margin"
+		app:riv_oval="true"/>
+    	
+ 	<LinearLayout
+		android:id="@+id/lytContent"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:orientation="vertical"
+		android:paddingLeft="@dimen/item_padding_with_icon"
+		android:paddingRight="@dimen/standard_margin"
+		android:paddingTop="@dimen/standard_margin"
+		android:paddingBottom="@dimen/standard_margin"
+		android:layout_centerVertical="true">
+		
+		<TextView 
+			android:id="@+id/txtCategoryName"
+			android:layout_width="wrap_content" 
+			android:layout_height="wrap_content"
+			android:textAllCaps="true"
+			android:textColor="@color/text_and_icon_color"
+			android:textSize="@dimen/body"
+			android:background="@color/accent_color"
+			android:paddingLeft="@dimen/caption_padding"
+			android:paddingRight="@dimen/caption_padding"/>
+		
+		<TextView
+			android:id="@+id/txtTitle"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:textColor="@color/primary_text"
+			android:textSize="@dimen/title"
+			android:ellipsize="start"
+			android:maxLines="2"/>
+
+		<TextView
+			android:id="@+id/txtAuthorAndDate"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:textColor="@color/secondary_text"
+			android:textSize="@dimen/subhead"
+			android:visibility="invisible" />
+	</LinearLayout>
+	<View
+		android:layout_width="match_parent"
+		android:layout_height="@dimen/divider_height"
+		android:background="@color/divider_color"
+		android:layout_marginLeft="@dimen/item_padding_with_icon"/>
+	
+</RelativeLayout>

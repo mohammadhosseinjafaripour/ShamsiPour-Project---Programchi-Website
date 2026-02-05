@@ -1,0 +1,32 @@
+<resources>
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="standard_margin">16dp</dimen>
+
+    <!-- Image sizes -->
+    <dimen name="thumb_width">72dp</dimen>
+    <dimen name="thumb_height">72dp</dimen>
+
+    <!-- List item sizes -->
+    <dimen name="caption_padding">5dp</dimen>
+    <dimen name="item_padding_with_icon">111dp</dimen>
+    <dimen name="item_twoline_height">96dp</dimen>
+    <dimen name="item_singleline_height">48dp</dimen>
+    <dimen name="divider_height">1dp</dimen>
+    <dimen name="parallax_image_height">214dp</dimen>
+
+    <!-- Circular progress bar sizes -->
+    <dimen name="circleprogressbar_width">60dp</dimen>
+    <dimen name="circleprogressbar_height">60dp</dimen>
+    <dimen name="progress_bar_height">3dp</dimen>
+
+    <!-- text sizes -->
+    <dimen name="display_1">34sp</dimen>
+    <dimen name="headline">17sp</dimen>
+    <dimen name="title">16sp</dimen>
+    <dimen name="subhead">16sp</dimen>
+    <dimen name="body">14sp</dimen>
+
+    <!-- Floating action button sizes -->
+    <dimen name="flexible_space_show_fab_offset">120dp</dimen>
+
+</resources>
